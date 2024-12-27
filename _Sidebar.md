@@ -1,7 +1,7 @@
 <!-- TOC -->
 * [Wiki](/Home.md)
   * [Getting Started](./Getting-Started)
-    * [Installation](./Getting-Startedinstallation)
+    * [Installation](./Getting-Started#installation)
   * [Server Owners](./Server-Owners)
     * [Resource Pack Management](./Resource-Pack-Management)
       * [Configuration](./Resource-Pack-Management#configuration)
