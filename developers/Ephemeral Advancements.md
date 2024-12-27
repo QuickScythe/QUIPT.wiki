@@ -3,6 +3,9 @@ Ephemeral Advancements are QUIPT's answer to sending custom toasts to players, w
 > [!IMPORTANT]
 > Once the player has seen the toast, it will be removed from the server, so if you want to display the toast to multiple players, you'll need to create a new instance of `EphemeralAdvancement` for each player.
 
+> [!TIP]
+> `EphemeralAdvancement.Builder.icon` can also take an ItemStack object, if you want to use a custom item as the icon.
+
 ```java
 public void doSomething() {
     EphemeralAdvancement.Builder builder = new EphemeralAdvancement.Builder()
