@@ -1,6 +1,6 @@
 ## Ephemeral Advancements
 Ephemeral Advancements are QUIPT's answer to sending custom toasts to players, without having it tied to an advancement in the player's advancement tree. The recommended way of creating a new `EphemeralAdvancement` is to use the `EphemeralAdvancement.Builder` class.
-> [!NOTE]
+> [!IMPORTANT]
 > Once the player has seen the toast, it will be removed from the server, so if you want to display the toast to multiple players, you'll need to create a new instance of `EphemeralAdvancement` for each player.
 
 ```java
