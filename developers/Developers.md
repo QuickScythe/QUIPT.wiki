@@ -8,8 +8,8 @@ First, you'll need to make sure that QUIPT is installed on your server. You can 
 in the [Getting Started](./Getting-Started) page. Once it's installed, you'll want to add it as a dependency in
 your plugin.
 
-You can check for the latest build for QUIPT on the
-repository [here](https://repo.vanillaflux.com/service/rest/repository/browse/quipt/).
+> [!TIP]
+> You can find the latest build for QUIPT on the repository [here](https://repo.vanillaflux.com/service/rest/repository/browse/quipt/).
 
 ### Gradle
 
@@ -71,5 +71,5 @@ public class TestPluginLoader implements PluginLoader {
     }
 }
 ```
-You can find more information on how to use the MavenLibraryResolver class in the [Paper Docs](https://docs.papermc.io/paper/dev/getting-started/paper-plugins#loaders).
-
+> [!NOTE]
+> You can find more information on how to use the MavenLibraryResolver class in the [Paper Docs](https://docs.papermc.io/paper/dev/getting-started/paper-plugins#loaders).

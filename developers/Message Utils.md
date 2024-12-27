@@ -1,5 +1,9 @@
 # Messages
-QUIPT provides a way to store messages in a `messages.json`, either for repeated usage, or to allow server owners to configure messages. Messages can be managed by the `MessageUtils` class. You'll want to add your messages when your plugin enables. Once a messages has been added, it doesn't need to be added again, but it also doesn't override the message if it already exists, so adding all your messages in the `onEnable` method is a good idea to make sure all messages are added.
+QUIPT provides a way to store messages in a `messages.json`, either for repeated usage, or to allow server owners to configure messages. Messages can be managed by the `MessageUtils` class. You'll want to add your messages when your plugin enables.
+
+> [!TIP]
+> Once a messages has been added, it doesn't need to be added again, but it also doesn't override the message if it already exists, so adding all your messages in the `onEnable` method is a good idea to make sure all messages are added.
+
 ```java
 import me.quickscythe.quipt.utils.chat.MessageUtils;
 
@@ -14,7 +18,7 @@ public class TestPlugin extends JavaPlugin {
 ```
 
 ## Variable Replacements
-Messages can contain variables that are replaced with values when the message is sent. Variables are denoted by `[#]` where `#` is an integer telling the `MessageUtils` class which variable to replace. Variables are replaced by the order of `#`, so `[0]` will be the first to be replaced, and `[1]` will be the second, and so on. Variables are supplied when the message is requested, and are replaced in the order they are supplied. If a variable is missing, it will be left as `[#]`. If a variable is supplied that isn't in the message, it will be ignored. Here's an example of a message with variables:
+Messages can contain variables that are replaced with values when the message is sent. Variables are denoted by `[#]` where `#` is an integer telling the `MessageUtils` class which variable to replace. Variables are replaced by the order of `#`, so `[0]` will be the first to be replaced, and `[1]` will be the second, and so on. If a variable is missing, it will be left as `[#]`. If a variable is supplied that isn't in the message, it will be ignored. Here's an example of a message with variables:
 ```java
 import me.quickscythe.quipt.utils.chat.MessageUtils;
 //...
