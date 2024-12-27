@@ -22,6 +22,9 @@ public class DefaultConfig extends Config {
 ## Registering a Config
 To register a configuration file, you can use the `ConfigManager#registerConfig` method. This method will create a new configuration file in the `plugins/<your_plugin>/` directory with the file name and extension specified in the `ConfigTemplate` annotation. Below is an example of how to register a configuration file
 
+> [!NOTE]
+> While you can name any extension, even custom ones, the file contents will be in json format. More formats may be supported in the future
+
 ```java
 
 public class MyPlugin extends JavaPlugin {
