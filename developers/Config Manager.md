@@ -2,10 +2,10 @@
 The Config Manager is a utility class that allows you to easily manage the configuration files for QUIPT. The Config Manager allows you to load, save, and access configuration files with ease.
 
 ## Creating a Config Template
-Config Templates are classes that represent the structure of a configuration file. Config Templates are annotated with `@ConfigTemplate` and `@ConfigValue` annotations, as well as extends the `Config` class. The `@ConfigTemplate` annotation specifies the name and extension of the configuration file, while the `@ConfigValue` annotation specifies a field that should be serialized to the configuration file.
+Config Templates are classes that represent the structure of a configuration file. Config Templates are annotated with `@ConfigTemplate` and `@ConfigValue` annotations, as well as extends the `Config` class. The `@ConfigTemplate` annotation specifies the name and extension of the configuration file, while the `@ConfigValue` annotation specifies a field that should be serialized to the configuration file. Below is an example of a Config Template
 
 > [!NOTE]
-> While other extensions can be used, currently, the file contents will always be json. Below is an example of a Config Template
+> While other extensions can be used, currently, the file contents will always be json. More formats may be supported in the future.
 
 ```java
 @ConfigTemplate(name="config", ext="json")
@@ -22,8 +22,6 @@ public class DefaultConfig extends Config {
 ## Registering a Config
 To register a configuration file, you can use the `ConfigManager#registerConfig` method. This method will create a new configuration file in the `plugins/<your_plugin>/` directory with the file name and extension specified in the `ConfigTemplate` annotation. Below is an example of how to register a configuration file
 
-> [!NOTE]
-> While you can name any extension, even custom ones, the file contents will be in json format. More formats may be supported in the future
 
 ```java
 
