@@ -5,7 +5,7 @@ Here you'll find information on how to implement and interact with QUIPT with yo
 ## Implementing QUIPT
 
 First, you'll need to make sure that QUIPT is installed on your server. You can find more information on how to do this
-in the [Getting Started](/getting_started/Getting%20Started.md) page. Once it's installed, you'll want to add it as a dependency in
+in the [Getting Started](./Getting-Started) page. Once it's installed, you'll want to add it as a dependency in
 your plugin.
 
 You can check for the latest build for QUIPT on the
