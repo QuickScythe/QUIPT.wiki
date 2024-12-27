@@ -38,7 +38,7 @@ public class MyPlugin extends JavaPlugin {
 To access a configuration file, you can use the `ConfigManager#getConfig` method. This method will return an instance of the specified configuration file. Below is an example of how to access a configuration file
 
 > [!TIP]
-> When the file is loaded, the values will be set to the values in the file
+> When the file is loaded, the instance fields will be set to the values in the file
 
 > [!NOTE]
 > When the file is saved, the values set to the instance will be saved to the file
