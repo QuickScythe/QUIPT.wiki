@@ -1,5 +1,5 @@
 <!-- TOC -->
-* [Wiki](/Home.md)
+* [Wiki](./Home)
   * [Getting Started](./Getting-Started)
     * [Installation](./Getting-Started#installation)
   * [Server Owners](./Server-Owners)
