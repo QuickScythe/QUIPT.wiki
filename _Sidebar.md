@@ -17,4 +17,10 @@
       * [Registering a Config](./Config-Manager#registering-a-config)
       * [Using a Config](./Config-Manager#using-a-config)
     * [Commands](./Commands)
+      * [Creating a Command](./Commands#creating-a-command)
+      * [Registering a Command](./Commands#registering-a-command)
+      * [Using a Command](./Commands#using-a-command) 
+    * [SQL](./SQL)
+      * [Connecting to a Database](./SQL#connecting-to-a-database)
+      * [Executing Queries](./SQL#executing-queries)
 <!-- TOC -->

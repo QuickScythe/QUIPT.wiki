@@ -2,7 +2,7 @@
 QUIPT provides a simple [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class you can extend to help organize your commands.
 
 ## Creating a Command
-To create a command, you can extend the [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class and override the [`execute`]() method. Below is an example of how to create a command.
+To create a command, you can extend the [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class and override the [`execute`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html#execute()) method. Below is an example of how to create a command.
 
 ```java
 import me.quickscythe.quipt.commands.CommandExecutor;
