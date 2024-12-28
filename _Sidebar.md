@@ -16,4 +16,5 @@
       * [Creating a Config Template](./Config-Manager#creating-a-config-template)
       * [Registering a Config](./Config-Manager#registering-a-config)
       * [Using a Config](./Config-Manager#using-a-config)
+    * [Commands](./Commands)
 <!-- TOC -->

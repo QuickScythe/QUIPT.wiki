@@ -9,7 +9,7 @@ in the [Getting Started](./Getting-Started) page. Once it's installed, you'll wa
 your plugin.
 
 > [!TIP]
-> You can find the latest build for QUIPT on the repository [here](https://repo.vanillaflux.com/service/rest/repository/browse/quipt/).
+> You can find the latest build for QUIPT on the repository [here](https://repo.vanillaflux.com/service/rest/repository/browse/quipt/me/quickscythe/quipt-paper/).
 
 ### Gradle
 

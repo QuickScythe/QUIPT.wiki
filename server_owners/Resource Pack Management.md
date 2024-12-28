@@ -25,7 +25,7 @@ Below is the default configuration for the resource pack settings in the `resour
 - `version`: This is a value used to determine the Config version. This should not be changed.
 
 ### Commands
-There is currently a limited number of commands available for managing resource packs. Currently, there is just one major command for updating the pack manually (`/resourcepack update`), and one for reloading the pack (`/resourcepack reload`). Reloading the resourcepack works similar to pressing F3 + T in game, it will reload the resource pack without needing to disconnect from the server.
+There is currently a limited number of commands available for managing resource packs. Currently, there is just one major command for updating the pack manually (`/resourcepack update`), and one for reloading the pack (`/resourcepack reload`). Reloading the resource pack works similar to pressing F3 + T in game, it will reload the resource pack without needing to disconnect from the server.
 
 ### GitHub Integration
 You can set up GitHub to automatically update the resource pack for you. To do this, you'll need to configure the resource pack settings in the `resources.json` file (see [Configuration](#configuration) for more information). Once you've configured the resource pack settings, you can set up a GitHub webhook to send a POST request to the `/update` endpoint on your server (`http://{server_ip}:{server_port}/update`). This will automatically update the resource pack on your server whenever you push changes to the repository. You can find more information on how to set up a GitHub webhook [here](https://docs.github.com/en/developers/webhooks-and-events/webhooks/creating-webhooks).
