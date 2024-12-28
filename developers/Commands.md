@@ -2,7 +2,7 @@
 QUIPT provides a simple [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class you can extend to help organize your commands.
 
 ## Creating a Command
-To create a command, you can extend the [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class and override the [`execute`]() method. Below is an example of how to create a command
+To create a command, you can extend the [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class and override the [`execute`]() method. Below is an example of how to create a command.
 
 ```java
 import me.quickscythe.quipt.commands.CommandExecutor;
@@ -23,7 +23,7 @@ public class ExampleCommand extends CommandExecutor {
 ```
 
 ## Registering a Command
-Once you have a [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class, you can build it up and register it with the [`CommandExecutor.Builder`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.Builder.html) class. It's best practice to register commands in the `onEnable` method of your plugin. Below is an example of how to register a command
+Once you have a [`CommandExecutor`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.html) class, you can build it up and register it with the [`CommandExecutor.Builder`](https://ci.vanillaflux.com/view/QUIPT/job/quipt-paper/lastSuccessfulBuild/artifact/build/docs/javadoc/me/quickscythe/quipt/commands/CommandExecutor.Builder.html) class. It's best practice to register commands in the `onEnable` method of your plugin. Below is an example of how to register a command.
 
 ```java
 public class MyPlugin extends JavaPlugin {
