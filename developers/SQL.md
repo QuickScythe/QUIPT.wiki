@@ -12,22 +12,22 @@ public void connectToDatabase() {
 ```
 
 ## Executing Queries
-To execute queries on the database, you can use the `Database` class. The `Database` class provides methods for executing queries, updating data, and retrieving data. Below is an example of how to execute a query.
+To execute queries on the database, you can use the `SqlDatabase` class. The `SqlDatabase` class provides methods for executing queries, updating data, and retrieving data. Below is an example of how to execute a query.
 
 ```java
 public void executeQuery() {
     SqlDatabase database = SqlUtils.getDatabase("example");
-    database.query("SELECT * FROM table", resultSet -> {
-        try {
-            while (resultSet.next()) {
-                String column1 = resultSet.getString("column1");
-                int column2 = resultSet.getInt("column2");
-                System.out.println(column1 + " " + column2);
-            }
-        } catch (SQLException e) {
-            e.printStackTrace();
+    // '?' is a placeholder for variables to keep the query readable
+    ResultSet resultSet = database.query("SELECT * FROM ?", "table");
+    try {
+        while (resultSet.next()) {
+            String column1 = resultSet.getString("column1");
+            int column2 = resultSet.getInt("column2");
+            System.out.println(column1 + " " + column2);
         }
-    });
+    } catch (SQLException e) {
+        e.printStackTrace();
+    }
 }
 ```
 
