@@ -78,7 +78,7 @@
       * [Creating a Flutter]()
       * [Running a Flutter]()
     * [Network Utils (coming soon)]()
-    * [Discord Webhooks](./Discord-Webhooks)
+    * [Discord Webhooks](./Discord-Webhook)
         * [Creating a Webhook](./Discord-Webhooks#creating-a-webhook)
         * [Sending a Webhook](./Discord-Webhooks#sending-a-webhook)
         * [Removing a Webhook](./Discord-Webhooks#removing-a-webhook)
