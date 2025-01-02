@@ -18,8 +18,9 @@ public class ExampleCommand extends CommandExecutor {
     public LiteralCommandNode<CommandSourceStack> execute() {
         //Here we will just use the Paper API to build a simple command that shows the usage of the command
         String perm = "plugin.example.permission";
-        String usage = "Usage: /example - Shows this message";
-        literal(getName()).executes(context -> showUsage(context, perm, usage)).build();
+        //The "usage" message sent to the player if they have the correct permission,
+        //is retrieved from MessageUtils, with the key "cmd.<command>.usage"
+        literal(getName()).executes(context -> showUsage(context, perm)).build();
     }
 }
 ```
