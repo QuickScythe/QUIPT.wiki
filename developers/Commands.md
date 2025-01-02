@@ -17,7 +17,9 @@ public class ExampleCommand extends CommandExecutor {
     @Override
     public LiteralCommandNode<CommandSourceStack> execute() {
         //Here we will just use the Paper API to build a simple command that shows the usage of the command
-        literal(getName()).executes(context -> showUsage(context, "plugin.example.permission")).build();
+        String perm = "plugin.example.permission";
+        String usage = "Usage: /example - Shows this message";
+        literal(getName()).executes(context -> showUsage(context, perm, usage)).build();
     }
 }
 ```
